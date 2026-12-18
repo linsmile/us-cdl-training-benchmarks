@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 U.S. CDL Training Tuition, ELDT Hours &amp; Driver Wage Open Benchmark</title>
+  <meta name="description" content="Open CC-BY-4.0 dataset comparing public technical college vs. private ELDT CDL training tuition, clock hours, WIOA grant boards, and truck driver wages across 10 major U.S. freight states." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "U.S. CDL Training Tuition, ELDT Clock Hours & Driver Wage ROI Dataset (2027)",
+    "identifier": "https://doi.org/10.5281/zenodo.25387656",
+    "description": "Comparative benchmark of Class A CDL school tuition, FMCSA ELDT training hours, WIOA workforce grant pathways, and driver wages across 10 U.S. freight states.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isBasedOn": "https://cdlschoolhub.com/",
+    "creator": { "@type": "Organization", "name": "CDL School Hub", "url": "https://cdlschoolhub.com/" },
+    "distribution": [
+      { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "./us_cdl_state_benchmarks_2027.csv" },
+      { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "./us_cdl_eldt_programs_sample_2027.csv" }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --brand:#1d4ed8; --brand-soft:#eff6ff; --green:#047857; --green-soft:#ecfdf5; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    .wrap { max-width:1120px; margin:0 auto; padding:0 20px; }
+    header { background:#0f172a; color:#f8fafc; padding:48px 0 40px; border-bottom:4px solid #2563eb; }
+    .eyebrow { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; background:rgba(59,130,246,.2); color:#93c5fd; padding:4px 10px; border-radius:999px; margin-bottom:12px; }
+    h1 { margin:0 0 12px; font-size:clamp(26px,4vw,38px); line-height:1.2; }
+    header p { margin:0 0 24px; color:#cbd5e1; max-width:780px; font-size:16px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:12px; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:8px; font-weight:700; font-size:14px; text-decoration:none; }
+    .btn-primary { background:#2563eb; color:#fff; }
+    .btn-secondary { background:rgba(255,255,255,.12); color:#fff; border:1px solid rgba(255,255,255,.24); }
+    .stats-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin:-24px 0 32px; }
+    .stat-card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; box-shadow:0 4px 12px rgba(15,23,42,.05); }
+    .stat-label { font-size:12px; font-weight:700; text-transform:uppercase; color:var(--muted); }
+    .stat-val { font-size:28px; font-weight:800; margin:4px 0 2px; }
+    .stat-note { font-size:13px; color:var(--muted); }
+    section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:24px; margin-bottom:28px; }
+    h2 { margin-top:0; font-size:21px; }
+    a { color:var(--brand); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th,td { text-align:left; padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { background:#f1f5f9; font-size:12px; text-transform:uppercase; color:#334155; }
+    .sub { font-size:12px; color:var(--muted); margin-top:2px; }
+    .badge { display:inline-block; font-size:12px; background:var(--brand-soft); color:var(--brand); padding:3px 8px; border-radius:6px; font-weight:600; }
+    .pill { display:inline-block; font-size:12px; padding:3px 8px; border-radius:999px; font-weight:700; }
+    .pill-pub { background:var(--green-soft); color:var(--green); }
+    .pill-priv { background:#fef3c7; color:#b45309; }
+    .resource-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+    .res-card { border:1px solid var(--line); border-radius:10px; padding:16px; background:#f8fafc; }
+    .res-card h3 { margin:0 0 6px; font-size:16px; }
+    .res-card p { margin:0; font-size:13.5px; color:var(--muted); }
+    footer { text-align:center; padding:28px 0 48px; color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="eyebrow">Open Vocational Dataset &bull; DOI: 10.5281/zenodo.25387656</span>
+      <h1>2027 U.S. CDL Training Tuition, ELDT Clock Hours &amp; Driver Wage Benchmark</h1>
+      <p>Empirical comparison of public community college truck driving certificates versus private accelerated FMCSA ELDT academies across the 10 largest U.S. freight states, compiled by <a href="https://cdlschoolhub.com/" style="color:#93c5fd;text-decoration:underline;">CDL School Hub</a>.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://cdlschoolhub.com/tools/tuition-roi-calculator/">Launch Interactive Tuition &amp; WIOA ROI Calculator &rarr;</a>
+        <a class="btn btn-secondary" href="https://cdlschoolhub.com/tools/cdl-practice-test/">Free 2027 CDL Permit Practice Test</a>
+        <a class="btn btn-secondary" href="./us_cdl_state_benchmarks_2027.csv">Download State CSV</a>
+        <a class="btn btn-secondary" href="./us_cdl_eldt_programs_sample_2027.csv">Download 30-School CSV</a>
+        <a class="btn btn-secondary" href="https://colab.research.google.com/github/linsmile/us-cdl-training-benchmarks/blob/main/US_CDL_Tuition_vs_Driver_Wage_ROI_2027.ipynb">Open Analysis in Google Colab</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-label">Public Technical Colleges</div><div class="stat-val">$3,649</div><div class="stat-note">Avg midpoint tuition (202 avg clock hrs)</div></div>
+      <div class="stat-card"><div class="stat-label">Private ELDT Academies</div><div class="stat-val">$5,750</div><div class="stat-note">Avg midpoint tuition (168 avg clock hrs)</div></div>
+      <div class="stat-card"><div class="stat-label">Avg Entry Driver Wage</div><div class="stat-val">$47,500/yr</div><div class="stat-note">10-state first-year tractor-trailer benchmark</div></div>
+      <div class="stat-card"><div class="stat-label">Median Driver Wage</div><div class="stat-val">$58,068/yr</div><div class="stat-note">Up to $0 tuition via WIOA ITA grants</div></div>
+    </div>
+
+    <section>
+      <h2>1. 10-State CDL Tuition, Wage &amp; Workforce Grant Matrix</h2>
+      <p class="sub" style="margin-bottom:14px;">Explore verified FMCSA ELDT training providers, DMV permit fee breakdowns, and regional freight hiring corridors on <a href="https://cdlschoolhub.com/schools/">CDL School Hub's State Directory</a>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>State</th><th>Tuition Range</th><th>Entry Wage</th><th>Median Wage</th><th>Experienced</th><th>Primary Workforce Grant</th></tr></thead>
+          <tbody>
+            <tr><td><strong><a href="https://cdlschoolhub.com/schools/texas/">Texas (TX)</a></strong></td><td>$3,200 – $6,800</td><td>$46,800</td><td><strong>$57,420</strong></td><td>$76,500</td><td><span class="badge">Texas Workforce Solutions (WIOA)</span></td></tr>
+            <tr><td><strong><a href="https://cdlschoolhub.com/schools/florida/">Florida (FL)</a></strong></td><td>$2,800 – $6,500</td><td>$45,200</td><td><strong>$54,980</strong></td><td>$72,400</td><td><span class="badge">CareerSource Florida (WIOA)</span></td></tr>
+            <tr><td><strong><a href="https://cdlschoolhub.com/schools/california/">California (CA)</a></strong></td><td>$3,800 – $7,500</td><td>$51,500</td><td><strong>$63,850</strong></td><td>$84,200</td><td><span class="badge">America's Job Center CA (AJCC / WIOA)</span></td></tr>
+            <tr><td><strong><a href="https://cdlschoolhub.com/schools/ohio/">Ohio (OH)</a></strong></td><td>$3,500 – $6,900</td><td>$47,900</td><td><strong>$58,100</strong></td><td>$75,800</td><td><span class="badge">OhioMeansJobs &amp; Student Aid</span></td></tr>
+            <tr><td><strong><a href="https://cdlschoolhub.com/schools/georgia/">Georgia (GA)</a></strong></td><td>$1,800 – $6,200</td><td>$46,100</td><td><strong>$56,240</strong></td><td>$74,900</td><td><span class="badge">WorkSource GA &amp; HOPE Career Grant</span></td></tr>
+            <tr><td><strong><a href="https://cdlschoolhub.com/schools/illinois/">Illinois (IL)</a></strong></td><td>$3,600 – $6,800</td><td>$49,800</td><td><strong>$61,490</strong></td><td>$81,500</td><td><span class="badge">Illinois workNet Centers (WIOA)</span></td></tr>
+            <tr><td><strong><a href="https://cdlschoolhub.com/schools/pennsylvania/">Pennsylvania (PA)</a></strong></td><td>$3,900 – $7,200</td><td>$48,200</td><td><strong>$58,950</strong></td><td>$77,400</td><td><span class="badge">PA CareerLink Boards (WIOA)</span></td></tr>
+            <tr><td><strong><a href="https://cdlschoolhub.com/schools/north-carolina/">North Carolina (NC)</a></strong></td><td>$2,200 – $6,100</td><td>$45,800</td><td><strong>$55,620</strong></td><td>$73,600</td><td><span class="badge">NCWorks &amp; NC Community Colleges</span></td></tr>
+            <tr><td><strong><a href="https://cdlschoolhub.com/schools/indiana/">Indiana (IN)</a></strong></td><td>$3,400 – $6,500</td><td>$47,500</td><td><strong>$57,880</strong></td><td>$76,100</td><td><span class="badge">WorkOne &amp; Next Level Jobs Grant</span></td></tr>
+            <tr><td><strong><a href="https://cdlschoolhub.com/schools/tennessee/">Tennessee (TN)</a></strong></td><td>$2,100 – $6,300</td><td>$46,200</td><td><strong>$56,150</strong></td><td>$74,500</td><td><span class="badge">AJC Tennessee &amp; TCAT Wilder-Naifeh</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Featured Public Technical College vs. Private ELDT Program Profiles</h2>
+      <div class="table-wrap">
+        <table id="programsTable">
+          <thead><tr><th>School Profile</th><th>State</th><th>Institution Type</th><th>Midpoint Tuition</th><th>Clock Hours</th></tr></thead>
+          <tbody id="DynamicRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Licensing Guides &amp; Interactive Career Tools</h2>
+      <div class="resource-grid">
+        <div class="res-card"><h3><a href="https://cdlschoolhub.com/guides/wioa-cdl-grant-free-training-guide/">WIOA Free CDL Grant Guide</a></h3><p>Step-by-step roadmap to unlocking 100% tuition coverage via local American Job Center ITA vouchers.</p></div>
+        <div class="res-card"><h3><a href="https://cdlschoolhub.com/guides/cdl-school-cost-breakdown/">2027 CDL School Cost Breakdown</a></h3><p>Itemized tuition, DOT physical, CLP permit, road exam, and endorsement fee benchmarks.</p></div>
+        <div class="res-card"><h3><a href="https://cdlschoolhub.com/guides/paid-cdl-training-vs-private-schools/">Paid CDL vs. Private School Math</a></h3><p>12-month net earnings comparison between carrier-sponsored contracts and independent training.</p></div>
+        <div class="res-card"><h3><a href="https://cdlschoolhub.com/guides/fmcsa-eldt-requirements-explained/">FMCSA ELDT Requirements</a></h3><p>How 49 CFR Part 380 theory modules and behind-the-wheel range sign-offs work.</p></div>
+        <div class="res-card"><h3><a href="https://cdlschoolhub.com/guides/weekend-and-evening-cdl-classes/">Weekend &amp; Evening CDL Classes</a></h3><p>Part-time 8-to-12-week schedules for working career changers.</p></div>
+        <div class="res-card"><h3><a href="https://cdlschoolhub.com/guides/class-a-vs-class-b-cdl-comparison/">Class A vs. Class B CDL</a></h3><p>Salary, vehicle weight group, and regional job demand comparison.</p></div>
+        <div class="res-card"><h3><a href="https://cdlschoolhub.com/guides/cdl-endorsements-pay-boost-hazmat-tanker/">Hazmat, Tanker &amp; Doubles ROI</a></h3><p>First-year pay premiums and TSA clearance steps for X and T endorsements.</p></div>
+        <div class="res-card"><h3><a href="https://cdlschoolhub.com/guides/gi-bill-and-military-cdl-waivers/">GI Bill &amp; Military CDL Waivers</a></h3><p>How veterans combine VA education benefits with state Military Skills Test Waivers.</p></div>
+        <div class="res-card"><h3><a href="https://cdlschoolhub.com/guides/automatic-restriction-code-e-manual-cdl/">Manual vs. Code "E" Restriction</a></h3><p>Why manual-transmission ELDT still matters for heavy haul and specialized fleets.</p></div>
+        <div class="res-card"><h3><a href="https://cdlschoolhub.com/editorial-policy/">Data Sources &amp; Methodology</a></h3><p>Cross-verification standards drawing on FMCSA TPR, U.S. BLS OEWS 53-3032, and state boards.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      CC BY 4.0 &bull; <a href="https://doi.org/10.5281/zenodo.25387656">DOI: 10.5281/zenodo.25387656</a> &bull;
+      Maintained by <a href="https://cdlschoolhub.com/">CDL School Hub</a> (<a href="https://cdlschoolhub.com/about/">About</a> &bull; <a href="https://cdlschoolhub.com/contact/">Contact</a>)
+    </div>
+  </footer>
+  <script>
+    fetch('./us_cdl_eldt_programs_sample_2027.csv').then(r => r.text()).then(txt => {
+      const lines = txt.trim().split('\n').slice(1);
+      const tbody = document.getElementById('DynamicRows');
+      lines.forEach(line => {
+        const cols = line.split(',');
+        const name = cols[1], st = cols[2], city = cols[3], type = cols[4], mid = cols[8], hrs = cols[9], url = cols[12];
+        const isPub = type.includes('Public');
+        const tr = document.createElement('tr');
+        tr.innerHTML = '<td><a href="' + url + '"><strong>' + name + '</strong></a><div class="sub">' + city + ', ' + st + '</div></td>' +
+          '<td>' + st + '</td>' +
+          '<td><span class="pill ' + (isPub ? 'pill-pub' : 'pill-priv') + '">' + (isPub ? 'Public College' : 'Private Academy') + '</span></td>' +
+          '<td>$' + Number(mid).toLocaleString() + '</td>' +
+          '<td>' + hrs + ' hrs</td>';
+        tbody.appendChild(tr);
+      });
+    });
+  </script>
+</body>
+</html>
