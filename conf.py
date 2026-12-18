@@ -1,0 +1,5 @@
+project = "2027 U.S. CDL Training & ELDT Benchmark"
+copyright = "2027, CDL School Hub"
+author = "CDL School Hub"
+master_doc = "index"
+html_theme = "alabaster"
